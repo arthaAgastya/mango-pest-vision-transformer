@@ -11,6 +11,7 @@ tags:
   - modernization
   - research-artifact
 dataset: https://data.mendeley.com/datasets/94jf97jzc8/1
+model: https://huggingface.co/artha-agastya/mango-pest-classifier
 ---
 
 # Mango Pest Identifier — Vision Transformer Adaptation
