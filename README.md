@@ -10,6 +10,7 @@ tags:
   - agriculture
   - modernization
   - research-artifact
+dataset: https://data.mendeley.com/datasets/94jf97jzc8/1
 ---
 
 # Mango Pest Identifier — Vision Transformer Adaptation
