@@ -12,6 +12,8 @@ tags:
   - research-artifact
 dataset: https://data.mendeley.com/datasets/94jf97jzc8/1
 model: https://huggingface.co/artha-agastya/mango-pest-classifier
+Scope: Portfolio / research benchmark only; no commercial warranty or redistribution of third-party raw datasets.
+Source check: Dataset licenses and terms were not independently cleared for commercial packaging.
 ---
 
 # Mango Pest Identifier — Vision Transformer Adaptation
